@@ -28,7 +28,11 @@ management:
     readinessstate:
       enabled: true
     livenessstate:
-        enabled: true
+      enabled: true
+
+  logging:
+    level:
+      org.zalando.logbood: trace
 # ENABLE BELOW FOR TROUBLESHOOTING
 #      httpserver:
 #        wiretap: true
